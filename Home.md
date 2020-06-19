@@ -43,6 +43,6 @@ While completing tasks during each sprint the workflow is as follows:
 
 * Branches: should have short, descriptive names, using ”-” in place of spaces, and should contain your name at the end if multiple other devs are working on the same feature on their own local branches. 
   * Ex: linter-error-fixes-kate
-* Pull Requests: should first indicate if PR is a fix ([Fix])] or a new feature([New]), then uses a short descriptive title of the work done in the PR followed by the PR number
+* Pull Requests: should first indicate if PR is a fix ([Fix]) or a new feature([New]), then uses a short descriptive title of the work done in the PR followed by the PR number
   * Ex for new feature PR: [New] Added new developers to Readme contributors section #235 
   * Ex for bug fix PR: [Fix] Removed incorrect form titles on user profile #238
