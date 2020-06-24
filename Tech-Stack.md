@@ -8,14 +8,16 @@
 * Yarn
 
 ## Database Management:
-* Adminer (4.7.6)
-> View at localhost:3333
+* Prisma
+> localhost:5555
 * PostgreSQL 
 > localhost:5432
 
 ## Frameworks/Libraries:
 * JavaScript
 * Eslint (6.8.0)
+* Swagger
+> localhost:8080/api-docs
 * Airbnb JavaScript Style Guide
 * React Airbnb Style Guide
 * React (16.13.1)
@@ -25,5 +27,4 @@
 * Axios (0.19.2)
 * Bizcharts (3.5.8)
 > For a more detailed list of dependencies, check the package.json file in Upskill > services > frontend-v3 > package.json
-
 
