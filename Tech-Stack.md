@@ -5,6 +5,7 @@
 * Visual Studio Code
 * VSCode plugin: Prettier (5.1.0)
 * VSCode plugin: EsLinter  (2.1.5)
+* Yarn
 
 ## Database Management:
 * Adminer (4.7.6)
