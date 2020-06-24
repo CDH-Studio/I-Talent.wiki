@@ -8,7 +8,7 @@
 * Yarn
 
 ## Database Management:
-* Prisma
+* Prisma.io
 > localhost:5555
 * PostgreSQL 
 > localhost:5432
