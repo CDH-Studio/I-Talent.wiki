@@ -26,6 +26,6 @@
 * Bizcharts (3.5.8)
 > For a more detailed list of dependencies, check the package.json file in Upskill > services > frontend-v3 > package.json
 
-# Other Documentation:
+## Other Documentation:
 * API Docs - Swagger
 > localhost:8080/api-docs
