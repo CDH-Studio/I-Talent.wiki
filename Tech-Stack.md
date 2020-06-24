@@ -1,5 +1,7 @@
 # **I-Talent's List of Technologies:**
 
+The following list is a culmination of technologies used to develop and suport CDH Studio's app I-Talent.
+
 ## Development Tools:
 * Docker (2.2.0.4)
 * Visual Studio Code
