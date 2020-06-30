@@ -1,5 +1,5 @@
 ## Creating a template file from an existing project
-Execute the following command (assuming you have the oc cli, have authenticated yourself and selected the desired project)
+1. Execute the following command (assuming you have the oc cli, have authenticated yourself and selected the desired project)
 
 ```shell
 oc get secrets,is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
@@ -7,6 +7,17 @@ oc get secrets,is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
 > Note: You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project. (delete any line that has attributes such as `status`,`image`,`uid`,`creationTimestamp`,`resourceVersion`, and most annotation starting with `openshift.io/generated-by`)
 
 > Note 2.0: Exporting the secrets by adding `secrets` to the list of objects you'd like to export will be needed to clean up (read note 1) and you'll need to re-specify the secret as they will be encrypted
+
+2. Add this to the top of the file
+```yml
+kind: "Template"
+```
+3. Rename `items` to `objects` at the third line
+4. Remove at the end of the file
+```yml
+kind: "List"
+metadata: .....
+```
 
 ## Creating a new project based on that template file
 1. You'll need to create a new project, ex:
