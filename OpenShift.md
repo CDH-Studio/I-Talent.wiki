@@ -6,7 +6,7 @@ oc get secrets,is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
 ```
 > Note: You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project. (delete any line that has attributes such as `status`,`image`,`uid`,`creationTimestamp`,`resourceVersion`, and most annotation starting with `openshift.io/generated-by`)
 
-> Note 2.0: Exporting the secrets by adding `secrets` to the list of objects you'd like to export will be needed to clean up (read note 1) and you'll need to re-specify the secret as they will be encrypted
+> Note 2.0: Only keep the secrets that you'll need, same goes with services, deploy configurations, ...
 
 2. Add this to the top of the file
 ```yml
