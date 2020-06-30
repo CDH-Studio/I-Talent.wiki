@@ -2,9 +2,9 @@
 Execute the following command (assuming you have the oc cli, have authenticated yourself and selected the desired project)
 
 ```shell
-oc get bc,dc,svc,route,pvc -o yaml > mytemplate.yml
+oc get is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
 ```
-> Note: You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project.
+> Note: You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project. (delete any line that has attributes such as `status`,`image`,`uid`,`creationTimestamp`,`resourceVersion`, and most annotation starting with `openshift.io/generated-by`)
 
 > Note 2.0: Exporting the secrets by adding `secrets` to the list of objects you'd like to export will work but does not necessarily imports them via the `oc apply` command
 
@@ -13,7 +13,7 @@ oc get bc,dc,svc,route,pvc -o yaml > mytemplate.yml
 ```shell
 oc new-project italent-uat --description="UAT server for I-Talent (HR talent tracking tool)" --display-name="ITalent-uat"
 ```
-2. You'll need to create the appropriate image streams specified in the template file, ex:
+2. (you can skip this step if your template has your imagestreams) You'll need to create the appropriate image streams specified in the template file, ex:
 ```shell
 oc create imagestream frontend
 oc create imagestream backend
