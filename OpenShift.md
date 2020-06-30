@@ -32,7 +32,7 @@ oc create imagestream backend
 3. Specify your secrets in the openshift dashboard __(skip this step if your template has your secrets)__
 4. Apply your template to the create project, ex:
 ```shell
-oc apply -f ./myTemplate.yml
+oc new-app --file ./myTemplate.yml
 ```
 
 ## Deleting a project
