@@ -1,0 +1,28 @@
+## Creating a template file from an existing project
+Execute the following command (assuming you have the oc cli, have authenticated yourself and selected the desired project)
+
+```shell
+oc get bc,dc,svc,route,pvc -o yaml > mytemplate.yml
+```
+You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project.
+
+## Creating a new project based on that template file
+1. You'll need to create a new project, ex:
+```shell
+oc new-project italent-uat --description="UAT setver for I-Talent (HR talent tracking tool)" --display-name="ITalent-uat"
+```
+2. You'll need to create the appropriate image streams specified in the template file, ex:
+```shell
+oc create imagestream frontend
+oc create imagestream backend
+```
+3. Apply your template to the create project, ex:
+```shell
+oc apply -f ./myTemplate.yml
+```
+
+## Deleting a project
+If you messed up and need to start over, deleting your project is a good option:
+```shell
+oc delete project italent-uat
+```
