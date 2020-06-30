@@ -2,7 +2,7 @@
 Execute the following command (assuming you have the oc cli, have authenticated yourself and selected the desired project)
 
 ```shell
-oc get bc,dc,svc,route,pvc -o yaml > mytemplate.yml
+oc get bc,dc,svc,route,pvc,secrets -o yaml > mytemplate.yml
 ```
 You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project.
 
