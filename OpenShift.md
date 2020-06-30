@@ -4,7 +4,9 @@ Execute the following command (assuming you have the oc cli, have authenticated 
 ```shell
 oc get bc,dc,svc,route,pvc -o yaml > mytemplate.yml
 ```
-You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project.
+> Note: You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project.
+
+> Note 2.0: Exporting the secrets by adding `secrets` to the list of objects you'd like to export will work but does not necessarily imports them via the `oc apply` command
 
 ## Creating a new project based on that template file
 1. You'll need to create a new project, ex:
