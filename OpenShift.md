@@ -13,12 +13,12 @@ oc get secrets,is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
 ```shell
 oc new-project italent-uat --description="UAT server for I-Talent (HR talent tracking tool)" --display-name="ITalent-uat"
 ```
-2. (you can skip this step if your template has your imagestreams) You'll need to create the appropriate image streams specified in the template file, ex:
+2. You'll need to create the appropriate image streams specified in the template file __(skip this step if your template has your imagestreams)__
 ```shell
 oc create imagestream frontend
 oc create imagestream backend
 ```
-3. Specify your secrets in the openshift dashboard
+3. Specify your secrets in the openshift dashboard __(skip this step if your template has your secrets)__
 4. Apply your template to the create project, ex:
 ```shell
 oc apply -f ./myTemplate.yml
