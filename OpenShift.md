@@ -8,6 +8,29 @@ oc get secrets,is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
 
 > Note 2.0: Only keep the secrets that you'll need, same goes with services, deploy configurations, ...
 
+> Note 3.0: For the provisioned storage to work, you must remove the annotations, except for the `storage-provisioner`, 
+>
+> __ex:__
+> ```yaml
+> - apiVersion: v1
+>    kind: PersistentVolumeClaim
+>    metadata:
+>      annotations:
+>        volume.beta.kubernetes.io/storage-provisioner: kubernetes.io/aws-ebs
+>      finalizers:
+>        - kubernetes.io/pvc-protection
+>      name: postgresql
+>      namespace: italent-uat
+>      selfLink: /api/v1/namespaces/italent-uat/persistentvolumeclaims/postgresql
+>    spec:
+>      accessModes:
+>        - ReadWriteOnce
+>      resources:
+>        requests:
+>          storage: 1Gi
+>      storageClassName: gp2-resize-encrypted
+> ```
+
 2. Add this to the top of the file
 ```yml
 kind: "Template"
