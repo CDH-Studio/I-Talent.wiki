@@ -2,11 +2,11 @@
 Execute the following command (assuming you have the oc cli, have authenticated yourself and selected the desired project)
 
 ```shell
-oc get is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
+oc get secrets,is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
 ```
 > Note: You'll need to clean up the template file by removing any lines containing IP addresses, mention to the old resources, and to the old project. (delete any line that has attributes such as `status`,`image`,`uid`,`creationTimestamp`,`resourceVersion`, and most annotation starting with `openshift.io/generated-by`)
 
-> Note 2.0: Exporting the secrets by adding `secrets` to the list of objects you'd like to export will work but does not necessarily imports them via the `oc apply` command
+> Note 2.0: Exporting the secrets by adding `secrets` to the list of objects you'd like to export will be needed to clean up (read note 1) and you'll need to re-specify the secret as they will be encrypted
 
 ## Creating a new project based on that template file
 1. You'll need to create a new project, ex:
