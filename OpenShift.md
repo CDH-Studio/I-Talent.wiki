@@ -9,7 +9,7 @@ You'll need to clean up the template file by removing any lines containing IP ad
 ## Creating a new project based on that template file
 1. You'll need to create a new project, ex:
 ```shell
-oc new-project italent-uat --description="UAT setver for I-Talent (HR talent tracking tool)" --display-name="ITalent-uat"
+oc new-project italent-uat --description="UAT server for I-Talent (HR talent tracking tool)" --display-name="ITalent-uat"
 ```
 2. You'll need to create the appropriate image streams specified in the template file, ex:
 ```shell
