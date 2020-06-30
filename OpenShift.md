@@ -1,5 +1,5 @@
 ## Creating a template file from an existing project
-1. Execute the following command (assuming you have the oc cli, have authenticated yourself and selected the desired project)
+1. Execute the following command (assuming you have the oc cli, have authenticated yourself and selected the desired project), after `oc get` you can specify any [<object_type>](https://docs.openshift.com/container-platform/3.9/cli_reference/basic_cli_operations.html#object-types)
 
 ```shell
 oc get secrets,is,bc,dc,svc,route,pvc -o yaml > mytemplate.yml
