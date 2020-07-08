@@ -1,3 +1,12 @@
+## Setting up the I-Talent project based on the template
+Once you have created a new project from the described steps above, you'll need to configure a bit OpenShift to properly work
+1. Ensure that the routes have SSL/HTTPS enabled
+  - For every route, check "Secure route" and make sure "Insecure Traffic" is set to Redirect
+2. Set up webhooks in GitHub to trigger the build of images
+  - The OpenShift config should be already set, you'll only need to add webhooks in GitHub to send in the JSON format and specify the OpenShift webhook link
+3. Set up database
+  - Once the backend container is up, you'll need to migrate the database `yarn migrate` and seed the database with the options `yarn seed`
+
 ## Creating a template file from an existing project
 1. Execute the following command (assuming you have the oc CLI, have authenticated yourself and selected the desired project), after `oc get` you can specify any [<object_type>](https://docs.openshift.com/container-platform/3.9/cli_reference/basic_cli_operations.html#object-types)
 
@@ -53,7 +62,7 @@ oc create imagestream frontend
 oc create imagestream backend
 ```
 3. Specify your secrets in the OpenShift dashboard __(skip this step if your template has your secrets)__
-4. Apply your template to the create project, ex:
+4. Apply your template to the create project (specify any params by passing `-p PARAM=VALUE` to the command), ex:
 ```shell
 oc new-app --file ./myTemplate.yml
 ```
@@ -63,12 +72,3 @@ If you messed up and need to start over, deleting your project is a good option:
 ```shell
 oc delete project italent-uat
 ```
-
-## Setting up the I-Talent project based on the template
-Once you have created a new project from the described steps above, you'll need to configure a bit OpenShift to properly work
-1. Ensure that the routes have SSL/HTTPS enabled
-  - For every route, check "Secure route" and make sure "Insecure Traffic" is set to Redirect
-2. Set up webhooks in GitHub to trigger the build of images
-  - The OpenShift config should be already set, you'll only need to add webhooks in GitHub to send in the JSON format and specify the OpenShift webhook link
-3. Set up database
-  - Once the backend container is up, you'll need to migrate the database `yarn migrate` and seed the database with the options `yarn seed`
