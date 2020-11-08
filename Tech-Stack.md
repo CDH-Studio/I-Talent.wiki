@@ -1,33 +1,52 @@
-# **I-Talent's List of Technologies:**
+# Overall technologies
+The following technologies are used throughout our codebase (frontend and backend):
+- JavaScript as our programming language
+- [Yarn](https://classic.yarnpkg.com/lang/en/) for our package manager
+- [Docker](https://www.docker.com/) for consistent development across environment (locally or on the server)
+- [Keycloak](https://www.keycloak.org/) for user authentication in our application
 
-The following list is a culmination of technologies used to develop and suport CDH Studio's app I-Talent.
+## Testing
+- [Jest](https://jestjs.io/) for our testing
 
-## Development Tools:
-* Docker (2.2.0.4)
-* Visual Studio Code
-* VSCode plugin: Prettier (5.1.0)
-* VSCode plugin: EsLinter  (2.1.5)
-* Yarn
+## Linting
+- [ESLint](https://eslint.org/) for linting our code
+- [Prettier](https://prettier.io/) for keeping consistency in coding styles (a bit more rafined than ESLint)
 
-## Database Management:
-* Prisma.io
-> localhost:5555
-* PostgreSQL 
-> localhost:5432
+## CI/CD
+- [OpenShift](https://www.openshift.com/) for our application deployments
+- [Jenkins](https://www.jenkins.io/) for linting, testing, deploying, and releasing our application
+- [SonarQube](https://www.sonarqube.org/) for static code analysis
 
-## Frameworks/Libraries:
-* JavaScript
-* Eslint (6.8.0)
-* Airbnb JavaScript Style Guide
-* React Airbnb Style Guide
-* React (16.13.1)
-* Ant Design (4.1.4)
-* Redux (4.0.5)
-* Keycloak-js (10.0.1)
-* Axios (0.19.2)
-* Bizcharts (3.5.8)
-> For a more detailed list of dependencies, check the package.json file in Upskill > services > frontend-v3 > package.json
+# Frontend specific technologies
+In addition to the linters mentioned above, the frontend has a custom linter to clean the intl translation files and the frontend has the following technologies:
 
-## Other Documentation:
-* API Docs - Swagger
-> localhost:8080/api-docs
+- [React](https://reactjs.org/) for our frontend framework 
+- [Neutrino.js](https://neutrinojs.org/) for creating our React bundle
+- [Ant Design](https://ant.design/) for our main UI library
+- [Redux](https://redux.js.org/) for our state management library
+- [Chart.js](https://www.chartjs.org/) for our charting library
+
+> For an extensive list of libraries/packages, please look into the [package.json](https://github.com/CDH-Studio/I-Talent/blob/development/services/frontend/package.json) of the frontend service
+
+# Backend specific technologies
+- [Node.js](https://nodejs.org/en/) for our backend framework
+- [Express.js](https://expressjs.com/) for creating our REST APIs
+- [Swagger UI](https://swagger.io/tools/swagger-ui/) for documentation of our REST APIs
+
+## Database
+- [Prisma](https://www.prisma.io/) for interacting with our PostgreSQL database 
+  - [Prisma Studio](https://www.prisma.io/docs/concepts/components/prisma-studio) for interacting with the database via a web interface
+  - [Prisma Client](https://www.prisma.io/docs/concepts/components/prisma-client) for interacting with the database via JavaScript
+  - [Prisma Migrate](https://www.prisma.io/docs/concepts/components/prisma-migrate) for database migrations
+- [PostgreSQL](https://www.postgresql.org/) for persisting important application information
+- [Redis](https://redis.io/) for our session management storage for Keycloak
+
+> For an extensive list of libraries/packages, please look into the [package.json](https://github.com/CDH-Studio/I-Talent/blob/development/services/backend/package.json) of the backend service
+
+# Useful Visual Studio Code extensions
+If you are using [Visual Studio Code](https://code.visualstudio.com/), the following extensions are useful
+
+- [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
+- [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
+- [Prisma](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma)
