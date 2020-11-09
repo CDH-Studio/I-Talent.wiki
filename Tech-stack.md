@@ -46,7 +46,7 @@ In addition to the linters mentioned above, the frontend has a custom linter to 
 # Useful Visual Studio Code extensions
 If you are using [Visual Studio Code](https://code.visualstudio.com/), the following extensions are useful
 
-- [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
-- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint)
-- [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker)
-- [Prisma](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma)
+- [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) - automatic file formatting using our configuration and prettier warnings in the code
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) - eslint warnings in the code
+- [Docker](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-docker) - manage docker containers, networks, volumes, images inside Visual Studio Code
+- [Prisma](https://marketplace.visualstudio.com/items?itemName=Prisma.prisma) - prisma schema file formatter and warnings
