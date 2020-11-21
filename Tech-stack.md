@@ -21,7 +21,7 @@ The following technologies are used throughout our codebase (frontend and backen
 In addition to the linters mentioned above, the frontend has a custom linter to clean the intl translation files and the frontend has the following technologies:
 
 - [React](https://reactjs.org/) for our frontend framework 
-- [Neutrino.js](https://neutrinojs.org/) for creating our React bundle
+- [Craco](https://github.com/gsoft-inc/craco) for creating our React bundle
 - [Ant Design](https://ant.design/) for our main UI library
 - [Redux](https://redux.js.org/) for our state management library
 - [Chart.js](https://www.chartjs.org/) for our charting library
